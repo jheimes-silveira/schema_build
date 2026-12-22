@@ -1,9 +1,26 @@
 # Schema Build
 
+> ## ⚠️ Pacote descontinuado — migre para [schema_sdui](https://pub.dev/packages/schema_sdui)
+>
+> O pacote **`schema_build`** foi renomeado e evoluiu para **[`schema_sdui`](https://pub.dev/packages/schema_sdui)** no pub.dev.
+>
+> **Este repositório e o pacote `schema_build` não receberão mais manutenção.** Novas correções, recursos e releases acontecem apenas em `schema_sdui`.
+>
+> **Migração:**
+>
+> ```bash
+> flutter pub remove schema_build
+> flutter pub add schema_sdui
+> ```
+>
+> Atualize também os imports no código de `package:schema_build/...` para `package:schema_sdui/...`. Consulte o README do novo pacote para detalhes da API atual.
+
 [![pub package](https://img.shields.io/pub/v/schema_build.svg)](https://pub.dev/packages/schema_build)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 **Schema Build** is a professional **Server-Driven UI (SDUI)** engine and visual builder for Flutter. It enables you to create dynamic, extensible, and real-time updatable interfaces via JSON, without the need for new store deployments.
+
+> **English:** This package is **deprecated**. Please use **[schema_sdui](https://pub.dev/packages/schema_sdui)** — `schema_build` is no longer maintained.
 
 ---
 
@@ -159,6 +176,8 @@ class DynamicScreen extends StatelessWidget {
 ---
 
 ## 🇧🇷 Português (Resumo)
+
+> **Atenção:** use **[schema_sdui](https://pub.dev/packages/schema_sdui)**. O pacote `schema_build` está descontinuado e não terá novas versões.
 
 **Schema Build** é um motor de Server-Driven UI e editor visual profissional para Flutter. Ele permite criar layouts dinâmicos via JSON com um sistema de estado reativo baseado em **Push**.
 

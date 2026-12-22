@@ -1,3 +1,8 @@
+## 0.1.2 - 2025-12-22
+
+* **Descontinuado:** o pacote foi substituído por [`schema_sdui`](https://pub.dev/packages/schema_sdui). `schema_build` não receberá mais manutenção; migre imports e dependência para `schema_sdui`.
+* **Docs:** README atualizado com aviso de depreciação e instruções de migração.
+
 ## 0.1.1
 
 * **Component Properties**: Added `properties` field to `ComponentDefinition` to allow default values for new nodes.

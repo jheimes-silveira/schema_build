@@ -1,6 +1,6 @@
 name: schema_build
-description: "A professional Server-Driven UI (SDUI) engine and visual builder for Flutter. Create, manage, and update dynamic layouts in real-time via JSON with zero-rebuild reactivity."
-version: 0.1.1
+description: "DEPRECATED: use schema_sdui on pub.dev. Legacy Server-Driven UI (SDUI) engine for Flutter — unmaintained."
+version: 0.1.2
 homepage: https://github.com/jheimes-silveira/schema_build
 repository: https://github.com/jheimes-silveira/schema_build
 issue_tracker: https://github.com/jheimes-silveira/schema_build/issues
